@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+ 
+# Virtual environments
+.venv/
+venv/
+env/
+ 
+# IDE
+.vscode/
+.idea/
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Local data
+data/input/*
+data/output/*
+ 
+# Raster / satellite data
+*.jp2
+*.tif
+*.tiff
+*.img
+*.hjp2
+ 
+# Python packaging
+*.egg-info/
+dist/
+build/
+ 
+# Local environments / secrets
+.env
